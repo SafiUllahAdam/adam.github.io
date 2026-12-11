@@ -5,6 +5,11 @@ summary: ''
 date: 2022-10-24
 type: landing
 
+# The home page is the hand-built portfolio in static/index.html.
+# Remove the two lines below to bring back the old Hugo Blox home page.
+build:
+  render: never
+
 sections:
   - block: resume-biography-3
     content:
