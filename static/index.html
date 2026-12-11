@@ -45,6 +45,7 @@
   .entry .top b { font-weight:700; } .entry .top span { color:var(--muted); font-size:14.5px; white-space:nowrap; }
   .entry .org { color:var(--muted); font-style:italic; }
   .entry p { margin:4px 0 0; }
+  .hl { background:#fff3cd; padding:1px 6px; border-radius:4px; }
   table { width:100%; border-collapse:collapse; font-size:14.5px; margin:6px 0 4px; }
   th, td { border:1px solid var(--line); padding:9px 11px; text-align:left; vertical-align:top; }
   th { background:var(--soft); font-weight:700; }
@@ -119,21 +120,20 @@
     <div class="entry">
       <div class="top"><b>BSc Computer Engineering</b><span>Oct 2020 – Oct 2024</span></div>
       <div class="org">National University of Technology (NUTECH), Islamabad, Pakistan</div>
-      <p>Competitive research funding for the final-year project on driver fatigue detection, selected among the Top 15 National AI Projects.</p>
+      <p>Competitive research funding for the final-year project on driver fatigue detection, selected among the Top 15 National AI Projects and featured on national television.</p>
     </div>
 
     <h2 id="publications">Publications</h2>
     <ul class="plain">
-      <li>More Edges, Better Links? Deciding Whether and Which Edges to Add for GNN Link Prediction.<br><i>Submitted to the ACM Web Conference (WWW) 2027.</i></li>
-      <li>SafePose-Edge: A Unified Pose-Driven Framework for Real-Time Driver Monitoring and Worker Safety Monitoring on Low-Cost Edge Hardware.<br><i>Submitted to IEEE SAS 2027.</i></li>
-      <li>Driver Safety using Human Pose Estimation.<br><i>Presented at ICET 2026.</i> <a href="/publications/driver-safety-icet/">Details</a> · <a href="https://github.com/SafiUllahAdam/human_pose_estimation">Code</a></li>
+      <li>More Edges, Better Links? Deciding Whether and Which Edges to Add for GNN Link Prediction.<br><i>Submitted to the ACM Web Conference (WWW) 2027.</i> <a href="https://openreview.net/forum?id=xShdWhKm1Q#discussion">Details</a></li>
+      <li>SafePose-Edge: A Unified Pose-Driven Framework for Real-Time Driver Monitoring and Worker Safety Monitoring on Low-Cost Edge Hardware.<br><i>Submitted to IEEE SAS 2027.</i> <a href="https://drive.google.com/file/d/1C11txtjxqiewfFxYVfCnXID1DwM-FH7Z/view?usp=sharing">Details</a></li>
     </ul>
 
     <h2 id="experience">Experience</h2>
     <div class="entry">
       <div class="top"><b>Research Intern</b><span>Mar 2026 – Oct 2026</span></div>
       <div class="org">LIRIS Laboratory, Université Claude Bernard Lyon 1, France</div>
-      <p>Designed a structure-aware graph neural network augmentation framework in PyTorch Geometric and benchmarked GraphSAGE and GATv2 on 30 graphs. Contributed to a collaborative, semi-supervised anomaly detection framework with DeepSets attention fusion.</p>
+      <p>Designed a structure-aware graph neural network augmentation framework in PyTorch Geometric and benchmarked GraphSAGE and GATv2 on 30 graphs. Contributed to a collaborative, semi-supervised anomaly detection framework that combines multiple detectors through permutation-invariant attention fusion.</p>
     </div>
     <div class="entry">
       <div class="top"><b>Chief Operating Officer</b><span>Freelance</span></div>
@@ -141,19 +141,9 @@
       <p>Building a cloud-hosted analytics platform for Australia's NBL1 with automated ETL pipelines, database integration, role-based access and scouting dashboards.</p>
     </div>
     <div class="entry">
-      <div class="top"><b>Student Tutor</b><span>Sep 2025 – Apr 2026</span></div>
-      <div class="org">International Relations Office, Université Claude Bernard Lyon 1</div>
-      <p>First point of contact for incoming international students: welcome desks, campus services and administrative procedures.</p>
-    </div>
-    <div class="entry">
-      <div class="top"><b>Project Manager</b><span>Aug 2025</span></div>
-      <div class="org">Charginity Ltd · EV charging vendor selection, China</div>
-      <p>Evaluated EV charger manufacturers on-site, assessed grid capacity and transformer requirements, and selected a vendor at one-third of the cost ($25k vs $77k).</p>
-    </div>
-    <div class="entry">
-      <div class="top"><b>Generative AI Training</b><span>Jun 2025</span></div>
+      <div class="top"><b>Generative AI Training · NeuroRead: LLM/RAG research assistant</b><span>Jun 2025</span></div>
       <div class="org">Pakistan Engineering Council</div>
-      <p>Built NeuroRead, an LLM-based RAG research assistant, and was selected as Best Performer.</p>
+      <p>Built <a href="/projects/neuroread/">NeuroRead</a>, an LLM-based RAG research assistant with PDF/DOCX ingestion. Implemented the full retrieval pipeline (text extraction, chunking, embeddings, vector search and live arXiv discovery) and grounded every answer in retrieved passages to reduce hallucinations. <b class="hl">Selected as Best Performer of the program.</b></p>
     </div>
 
     <h2 id="projects">Selected work and code</h2>
@@ -162,7 +152,7 @@
       <tbody>
         <tr><td>Structure-aware graph augmentation for GNNs (2026)</td><td>Designed the augmentation framework and ran the benchmark with GraphSAGE and GATv2 on 30 graphs.</td><td><a href="https://github.com/SafiUllahAdam/virgo-repro">GitHub</a></td></tr>
         <tr><td>Lost in Translation: multilingual Text-to-SQL agent (2026)</td><td>Built a self-correcting LLM agent with Reflexion memory for English and Roman Urdu. 96.1% semantic accuracy over 2,000 runs, plus a Streamlit app.</td><td><a href="https://github.com/SafiUllahAdam/lost-in-translation">GitHub</a></td></tr>
-        <tr><td>CLADBench: collaborative anomaly detection (2026)</td><td>Contributed to a semi-supervised, multi-model anomaly detection framework with DeepSets attention fusion.</td><td><a href="https://github.com/SafiUllahAdam/CLADBench_02_main">GitHub</a> · <a href="/projects/cladbench/">Page</a></td></tr>
+        <tr><td>CLADBench: collaborative anomaly detection (2026)</td><td>Contributed to a semi-supervised, multi-model anomaly detection framework with permutation-invariant attention fusion.</td><td><a href="https://github.com/SafiUllahAdam/CLADBench_02_main">GitHub</a> · <a href="/projects/cladbench/">Page</a></td></tr>
         <tr><td>NeuroRead: LLM/RAG research assistant (2025)</td><td>Built the retrieval pipeline: text extraction, chunking, embeddings, vector search and arXiv discovery. Answers are grounded in retrieved passages.</td><td><a href="/projects/neuroread/">Page</a></td></tr>
         <tr><td>Driver fatigue detection, BSc thesis (2024)</td><td>Built a real-time YOLOv8 pose model with attention-based feature fusion (93.8% test mAP) and deployed it on Jetson Nano with an OAK-D camera at 20 FPS.</td><td><a href="https://github.com/SafiUllahAdam/human_pose_estimation">GitHub</a> · <a href="/projects/driver-safety-pose-estimation/">Page</a></td></tr>
         <tr><td>Multilingual word embeddings (2026)</td><td>Aligned English and French embedding spaces with orthogonal Procrustes mapping, checked with a language-identification classifier at about 97% accuracy.</td><td><a href="https://github.com/SafiUllahAdam/Multilingual_Embeddings_nlp-">GitHub</a> · <a href="/projects/multilingual-embeddings/">Page</a></td></tr>
